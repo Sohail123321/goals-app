@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="My Goals">
 <meta name="theme-color" content="#050506">
-<link rel="manifest" href="manifest.json">
+<link rel="manifest" href="/goals-app/manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>My Goals</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1397,7 +1397,7 @@ updateRing();
 setInterval(updateRing, 60000);
 startTicker();
 
-if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator) navigator.serviceWorker.register('/goals-app/sw.js').catch(()=>{});
 </script>
 </body>
 </html>
