@@ -1396,6 +1396,8 @@ renderStreak();
 updateRing();
 setInterval(updateRing, 60000);
 startTicker();
+makeAddHandlers('goalInput', 'goalAddBtn', todayKey(), 'polishStatus', loadToday);
+makeAddHandlers('tomorrowInput', 'tomorrowAddBtn', tomorrowKey(), 'tomorrowStatus', loadTomorrow);
 
 </script>
 </body>
